@@ -5,7 +5,7 @@ Open page `/gui/import` from the menu to import your habits:
 
 # Import from JSON file
 
-The native format of beaver habits is also used for exports.
+The native format of Beaver Habits is also used for exports.
 
 Example:
 
@@ -28,7 +28,7 @@ Example:
 
 # Import from CSV
 
-Import from other habit tracker apps, e.g uhabit.
+Import from other habit tracker apps, e.g uhabit(Loop Habit).
 
 Example: `Checkmarks.csv`
 
