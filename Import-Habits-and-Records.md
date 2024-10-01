@@ -30,8 +30,9 @@ Example:
 
 Import from other habit tracker apps, e.g uhabit.
 
+Example: `Checkmarks.csv`
+
 ```csv
-Example:
 Date,Call mom,Order pizz,Running,Clean,
 2024-01-22,-1,-1,-1,-1,
 2024-01-21,2,-1,-1,-1,
