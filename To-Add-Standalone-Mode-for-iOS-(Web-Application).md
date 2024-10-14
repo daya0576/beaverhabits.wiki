@@ -1,7 +1,6 @@
 Please follow the steps below to add it as an icon on the home screen and make it launch in a separate window:
 
-<img src='https://github.com/user-attachments/assets/190e9288-9810-4606-84cb-0dfe91c8732a' width='200'>
-<img src='https://github.com/user-attachments/assets/53ad0665-f032-4242-849d-105e64193a10' width='200'>
-<img src='https://github.com/user-attachments/assets/708b3b7c-0003-4153-9484-ed2325217197' width='200'>
-<img src='https://github.com/user-attachments/assets/a23df5a3-6ad5-467b-a0c5-fe696baf4c8f' width='200'>
-
+<img src='https://github.com/user-attachments/assets/ead94e41-cfda-44c1-89e1-46b586af7305' width='200'>
+<img src='https://github.com/user-attachments/assets/0babf216-a7b1-4b9f-94d2-2b56f37fc7d3' width='200'>
+<img src='https://github.com/user-attachments/assets/e50b209b-c83f-4d32-bf3c-003d86fe90d8' width='200'>
+<img src='https://github.com/user-attachments/assets/df850ce2-8340-4195-9394-03bb5cc89ee6' width='200'>
