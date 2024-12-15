@@ -4,6 +4,7 @@ The Beaver Habit Tracker API gives you the ability to create, update, list and c
 Please check out this [Swagger UI documentation](https://beaverhabits.com/docs#/habits) for all the APIs.
 
 # Tutorial
+[Postman](https://www.getpostman.com/) Collection containing the HTTP requests used in this walkthrough is provided in this [gist](https://gist.github.com/daya0576/bfd6e467deb87f76ab7253b6c1e64127).
 
 ## Task 1 – Obtain an Access Token
 This task produces an access token with your username and password:
@@ -69,10 +70,9 @@ curl --request POST \
 # Task4 - Show Recent Habit Completions
 ```shell
 # request
-curl --request GET \
-  --url '{{endpoint}}/api/v1/habits/f41e44/completions?date_fmt=%25d-%25m-%25Y&date_start=01-12-2024&date_end=30-12-2024&sort=asc' \
-  --header 'accept: application/json' \
-  --header 'authorization: Bearer {{accessToken}}'
+curl --location '{{endpoint}}/api/v1/habits/f41e44/completions?date_fmt=%d-%m-%Y&date_start=01-12-2024&date_end=30-12-2024&sort=asc' \
+--header 'accept: application/json' \
+--header 'Authorization: Bearer {{accessToken}}'
 
 # response
 [
