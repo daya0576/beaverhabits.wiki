@@ -1,5 +1,3 @@
-# Paddle Pricing
-
 To ensure sustainable development, we are pleased to introduce the following pricing options:
 
 ## Self-hosted
