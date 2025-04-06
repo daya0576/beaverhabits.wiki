@@ -4,7 +4,7 @@ Please follow the steps below to enable periodic habits:
 
 # Step1: Edit Habit
 
-For any existing habit, you can enable this feature on the habit page:   
+You can enable this feature on any existing habit:   
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/1bcfb30a-9bb6-4793-b027-42b910799ca1" />
 
 For example, visit my mother every second weekend:   
