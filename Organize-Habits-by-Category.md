@@ -16,3 +16,7 @@ It's a bit wild to inject tags into habit names, but it's the most convenient wa
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/07bde8ac-4a17-4ddc-999e-06337ab8bfe4" />
 
+## Step 3: Hide/show tag filters
+
+https://github.com/user-attachments/assets/01ccb13e-4d72-4820-b665-0ff509364828
+
