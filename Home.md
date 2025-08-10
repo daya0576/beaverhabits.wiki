@@ -9,18 +9,27 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 
 ## Features
 
-### Extensibility: 
-- [Import From Existing Setup](https://github.com/daya0576/beaverhabits/wiki/Import-From-Existing-Setup)
-- [Beaver Habit Tracker API How‐to Guide](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-API-How%E2%80%90to-Guide)
-- [To Add Standalone Mode for iOS (Web Application)](https://github.com/daya0576/beaverhabits/wiki/To-add-standalone-mode-for-iOS-(Web-Application))
+### Extensibility
+- [x] [Import From Existing Setup](https://github.com/daya0576/beaverhabits/wiki/Import-From-Existing-Setup)
+- [x] [Beaver Habit Tracker API How‐to Guide](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-API-How%E2%80%90to-Guide)
+- [x] [iOS Web App Support](https://github.com/daya0576/beaverhabits/wiki/To-add-standalone-mode-for-iOS-(Web-Application))
 
-### Habit Management:
-- [Organize Habits by Category](https://github.com/daya0576/beaverhabits/wiki/Organize-Habits-by-Category)
-- [Periodic habits](https://github.com/daya0576/beaverhabits/wiki/Periodic-habits)
+### Habit Management
+- [x] [Context Menu Actions](https://github.com/daya0576/beaverhabits/releases/tag/v0.7.0) (edit/duplicate/archive)
+- [x] Daily Notes & Comments
+- [x] Flexible Habit Ordering
+- [x] [Organize Habits by Category](https://github.com/daya0576/beaverhabits/wiki/Organize-Habits-by-Category)
+- [x] [Periodic habits](https://github.com/daya0576/beaverhabits/wiki/Periodic-habits)
+- [ ] Measurable Habits (Coming Soon)
+- [ ] Multiple States (Planned)
 
-### Themes:
-- Light mode/dark mode 
-- Customization of CSS Style
+## Authentication
+- [x] Trusted Header SSO
+- [x] Bypass login page
+
+### Appearance
+- [x] Theme Options (Light Mode/Dark Mode)
+- [x] Custom CSS Styling
 
 ## Personal Notes
 - [Beaver Habit Tracker Onboard](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-Onboard)
