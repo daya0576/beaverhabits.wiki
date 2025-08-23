@@ -31,7 +31,7 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 - [x] Theme Options (Light Mode/Dark Mode)
 - [x] Custom CSS Styling
 
-## Personal Notes
+## Read more..
 - [Beaver Habit Tracker Onboard](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-Onboard)
 - [Automated Dcoker Builds](https://github.com/daya0576/beaverhabits/wiki/Automated-Dcoker-Builds)
 - [Accessibility Improvements & Tips](https://github.com/daya0576/beaverhabits/discussions/94)
