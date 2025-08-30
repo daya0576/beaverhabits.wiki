@@ -10,18 +10,20 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 # Features
 
 ## Extensibility
-- [x] [Import From Existing Setup](https://github.com/daya0576/beaverhabits/wiki/Import-From-Existing-Setup)
 - [x] [Beaver Habit Tracker API How‐to Guide](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-API-How%E2%80%90to-Guide)
+- [x] [Import From Existing Setup](https://github.com/daya0576/beaverhabits/wiki/Import-From-Existing-Setup)
 - [x] [iOS Web App Support](https://github.com/daya0576/beaverhabits/wiki/To-add-standalone-mode-for-iOS-(Web-Application))
 
-## Habit Management
-- [x] [Context Menu Actions](https://github.com/daya0576/beaverhabits/releases/tag/v0.7.0) (edit/duplicate/archive)
+## Habit Tracking
 - [x] Daily Notes & Descriptions
-- [x] Flexible Habit Ordering
-- [x] [Organize Habits by Category](https://github.com/daya0576/beaverhabits/wiki/Organize-Habits-by-Category)
 - [x] [Periodic habits](https://github.com/daya0576/beaverhabits/wiki/Periodic-habits)
 - [ ] Measurable Habits (Coming Soon)
 - [ ] Multiple States (Planned)
+
+## Habit Management
+- [x] [Context Menu Actions](https://github.com/daya0576/beaverhabits/releases/tag/v0.7.0) (edit/duplicate/archive)
+- [x] Flexible Habit Ordering
+- [x] [Organize Habits by Category](https://github.com/daya0576/beaverhabits/wiki/Organize-Habits-by-Category)
 
 ## Authentication
 - [x] Trusted Header SSO
