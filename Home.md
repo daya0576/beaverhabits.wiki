@@ -31,7 +31,7 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 
 ## Appearance
 - [x] [Theme Options (Light Mode/Dark Mode)](https://github.com/daya0576/beaverhabits/releases/tag/v0.6.0)
-- [x] Custom CSS Styling
+- [x] [Custom CSS Styling](https://github.com/daya0576/beaverhabits/issues/155)
 
 # Read more..
 - [Beaver Habit Tracker Onboard](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-Onboard)
