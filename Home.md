@@ -15,7 +15,7 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 - [x] [iOS Web App Support](https://github.com/daya0576/beaverhabits/wiki/To-add-standalone-mode-for-iOS-(Web-Application))
 
 ## Habit Tracking
-- [x] Daily Notes & Descriptions
+- [x] [Daily Notes & Descriptions](https://github.com/daya0576/beaverhabits/wiki/Daily-Notes-&-Descriptions)
 - [x] [Periodic habits](https://github.com/daya0576/beaverhabits/wiki/Periodic-habits)
 - [ ] Measurable Habits (Coming Soon)
 - [ ] Multiple States (Planned)
