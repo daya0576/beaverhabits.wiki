@@ -18,7 +18,6 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 - [x] [Daily Notes & Descriptions](https://github.com/daya0576/beaverhabits/wiki/Daily-Notes-&-Descriptions)
 - [x] [Periodic habits](https://github.com/daya0576/beaverhabits/wiki/Periodic-habits)
 - [ ] Measurable Habits (Coming Soon)
-- [ ] Multiple States (Planned)
 
 ## Habit Management
 - [x] [Context Menu Actions](https://github.com/daya0576/beaverhabits/releases/tag/v0.7.0) (edit/duplicate/archive)
