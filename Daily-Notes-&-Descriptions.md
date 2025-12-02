@@ -5,7 +5,7 @@ There are three ways to add/edit a daily note:
 3. Double-click any note in the timeline on the habit detail page
 
 # Customize your streaks with tags
-Use tags to customize your streaks with different styles, colors, and labels.
+Use tags in note to customize your streaks with different styles, colors, and labels.
 
 | | Tags | Effect | Example |
 |---|---|---|---|
