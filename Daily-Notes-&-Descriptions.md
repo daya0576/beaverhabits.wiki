@@ -7,22 +7,22 @@ There are three ways to add/edit a daily note:
 # Customize your streaks with tags
 Use tags in note to customize your streaks with different styles, colors, and labels.
 
-| | Tags | Effect | Example |
+|  | Tags | Effect | Example |
 |---|---|---|---|
 | **Text Decorations** | `#skip` | Line-through | <img width="30" height="30" src="https://github.com/user-attachments/assets/5fafc855-2ff4-4bc5-8934-cb74bd466577" /> |
-| | `#mark` or `#star` | Underline | <img width="30" height="30" src="https://github.com/user-attachments/assets/32ca818e-4211-4ad1-9e96-069bf80f72eb" /> |
-| **Percentage** | `#0%` | Empty square | <img width="30" height="30" src="https://github.com/user-attachments/assets/c9d57d3a-adbd-48b1-aa0b-c04653338cc6" /> |
-| | `#50%` or `#1/2` | Half-filled | <img width="30" height="30" src="https://github.com/user-attachments/assets/c9ddf5a6-ae2f-400a-b89d-995d356d8f9e" /> |
-| | `#100%` | Filled | <img width="30" height="30" src="https://github.com/user-attachments/assets/1547ace6-f964-4695-9b87-8fce18efcb59" /> |
-| **Colors** | `#red` | #f44336 | <img width="30" height="30" src="https://github.com/user-attachments/assets/6cfd39c9-81cb-418f-a3bc-01af5d8f3040" /> |
-| | `#teal` | #009688 | <img width="30" height="30" src="https://github.com/user-attachments/assets/54fe1ae2-5ae0-4a00-bb95-f629d97b89ba" /> |
-| | `#E0E0E0` | Custom hex color | <img width="30" height="30" src="https://github.com/user-attachments/assets/05e83df2-9ef9-4f0c-9e7f-295fa488df79" /> |
+|  | `#mark` or `#star` | Underline | <img width="30" height="30" src="https://github.com/user-attachments/assets/6f71de89-aecc-41e9-ac02-9e35ac047116" /> |
+| **Custom Colors** | `#primary` | Brand colors | <img width="30" height="30" src="https://github.com/user-attachments/assets/1547ace6-f964-4695-9b87-8fce18efcb59" /> |
+|  | `#red`, `#teal` | Out-of-the-box colors | <img width="30" height="30" src="https://github.com/user-attachments/assets/6cfd39c9-81cb-418f-a3bc-01af5d8f3040" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/54fe1ae2-5ae0-4a00-bb95-f629d97b89ba" /> |
+|  | `#E0E0E0` | Custom hex colors | <img width="30" height="30" src="https://github.com/user-attachments/assets/05e83df2-9ef9-4f0c-9e7f-295fa488df79" /> |
+|  | `#_50%` or `#_1/2` | Adjust fill rate | <img width="30" height="30" src="https://github.com/user-attachments/assets/912a92a5-3296-42e8-8ecd-23d378e69626" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/30d0eab9-58e5-495d-b0aa-36b8fbe6d957" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/30762668-492e-4788-bd10-0533e696a131" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/4d01fcba-1ee4-4fca-a10d-8783044d5df5" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/d3da4d48-b7d7-4499-acb8-663691ecf415" /> |
+|  | `#*50%` or `#*1/2` | Adjust brightness | <img width="30" height="30" src="https://github.com/user-attachments/assets/c179f655-e48c-4b2e-9e7b-3fcc0c0c4e3b" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/f090a345-60fc-4123-8748-0a0bf1ff246c" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/3b14cde3-e8e5-407c-bc41-01d230416033" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/537c9705-ec5d-4aeb-8480-42fb88111501" /> <img width="30" height="30" src="https://github.com/user-attachments/assets/8eb81ec1-2841-47a7-829b-11380fdc0995" /> |
 | **Custom Labels** | `#^_^` | ASCII emoticon | <img width="30" height="30" src="https://github.com/user-attachments/assets/724f8934-d9a9-4e59-b375-766e0ae2ed3a" /> |
-| | `#♥️` | Custom emoji | <img width="30" height="30" src="https://github.com/user-attachments/assets/29ec7900-1e6b-4ebe-9f2f-b4d15d573571" /> |
-| | `#txt` | Custom text | <img width="30" height="30" src="https://github.com/user-attachments/assets/b92babc2-de4e-4b61-b891-c1cefff027f4" /> |
-| | `#"50%"` | Escape special text | <img width="30" height="30" src="https://github.com/user-attachments/assets/f30d891d-3fff-49b4-8085-1e3efd6ad88d" /> |
-
+|  | `#♥️` | Custom emoji | <img width="30" height="30" src="https://github.com/user-attachments/assets/29ec7900-1e6b-4ebe-9f2f-b4d15d573571" /> |
+|  | `#txt` | Custom text | <img width="30" height="30" src="https://github.com/user-attachments/assets/b92babc2-de4e-4b61-b891-c1cefff027f4" /> |
+|  | `#"50%"` | Escape special text | <img width="30" height="30" src="https://github.com/user-attachments/assets/f30d891d-3fff-49b4-8085-1e3efd6ad88d" /> |
 
 > For a complete list of color shortcuts, check out the [Quasar Color Palette](https://quasar.dev/style/color-palette#color-list).
 > 
 > Feel free to suggest more customization styles!
+
+
