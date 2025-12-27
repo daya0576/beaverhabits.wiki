@@ -1,4 +1,3 @@
-## Options
 
 | Name | Description |
 |:--|:--|
