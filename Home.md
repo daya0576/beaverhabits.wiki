@@ -20,7 +20,7 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 
 ## Habit Management
 - [x] [Context Menu Actions](https://github.com/daya0576/beaverhabits/releases/tag/v0.7.0) (edit/duplicate/archive)
-- [x] Flexible Habit Ordering
+- [x] [Reorder Habits](https://github.com/daya0576/beaverhabits/wiki/Reorder-Habits)
 - [x] [Organize Habits by Category](https://github.com/daya0576/beaverhabits/wiki/Organize-Habits-by-Category)
 
 ## Authentication
@@ -33,5 +33,5 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 
 # Read more..
 - [Beaver Habit Tracker Onboard](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-Onboard)
-- [Automated Dcoker Builds](https://github.com/daya0576/beaverhabits/wiki/Automated-Dcoker-Builds)
+- [Automated Docker Builds](https://github.com/daya0576/beaverhabits/wiki/Automated-Dcoker-Builds)
 - [Accessibility Improvements & Tips](https://github.com/daya0576/beaverhabits/discussions/94)
