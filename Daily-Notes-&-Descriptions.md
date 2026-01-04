@@ -4,15 +4,6 @@ There are three ways to add/edit a daily note:
 2. Long-press the streak icon on the habit detail page
 3. Double-click any note in the timeline on the habit detail page
 
-
-# Customize completion states
-Edit your habit to customize note completion states:    
-
-<img width="400"  alt="image" src="https://github.com/user-attachments/assets/8fd8f5ba-742f-452c-9c10-8c6d74c3c938" />
-<br>
-<img width="400"  alt="image" src="https://github.com/user-attachments/assets/e6c8a948-d737-4ddf-bdc7-d99869eb401a" /> 
-
-
 # Streak Customization
 Use note to customize your streaks with different styles, colors, and labels.
 
@@ -34,4 +25,10 @@ Use note to customize your streaks with different styles, colors, and labels.
 > 
 > Feel free to suggest more customization styles!
 
+# Customize completion states
+Edit your habit to customize note completion states:    
+
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/8fd8f5ba-742f-452c-9c10-8c6d74c3c938" />
+<br>
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/e6c8a948-d737-4ddf-bdc7-d99869eb401a" /> 
 
