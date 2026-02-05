@@ -1,5 +1,5 @@
 # How to add a note? 
-There are three ways to add/edit a daily note:
+You can add or edit daily notes in three ways:
 1. Long-press the habit checkbox on the main page
 2. Long-press the streak icon on the habit detail page
 3. Double-click any note in the timeline on the habit detail page
