@@ -3,6 +3,7 @@
 |:--|:--|
 | **HABITS_STORAGE**(str) | The `DATABASE` option stores everything in a single SQLite database file named habits.db. On the other hand, the `USER_DISK` option saves habits and records in a local json file. |
 | **FIRST_DAY_OF_WEEK**(int) | By default, the first day of the week is set as Monday. To change it to Sunday, you can set it as `6`. |
+| **TIME_ZONE**(str) | Override the browser-detected timezone for all users. Use a valid IANA timezone name, e.g. `America/New_York`, `Europe/London`, `Asia/Tokyo`. When not set, timezone is detected from the user's browser. |
 | **ALIGN_TODAY_TO_DAY_OF_WEEK**(int) | Set to 0-6 to align today to specific day of week, e.g., 4 for Friday. This enables displaying a complete week (Monday-Sunday) even when current day is mid-week. |
 | **MAX_USER_COUNT**(int) | By setting it to `1`, you can prevent others from signing up in the future. |
 | **ENABLE_IOS_STANDALONE**(bool) | Experiential feature to  enable standalone mode on iOS. The default setting is `true`. |
