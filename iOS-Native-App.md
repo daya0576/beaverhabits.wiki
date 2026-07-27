@@ -1,15 +1,6 @@
-# 001 — Multi-Method Sync (iCloud / API self-host / API cloud)
+**Try BeaverHabits for iOS:** [Join the TestFlight beta](https://testflight.apple.com/join/cGqCCNQ3)
 
-Offline-first. The **local JSON file is always the working copy** — every tap updates
-memory + UI + file immediately, with no network in the path. Sync then runs in two lanes:
-
-| Lane | Carries | Transport | When |
-|---|---|---|---|
-| **Realtime tick** | tick done / note only | **WebSocket** `wss://…/ws/sync` | while app is foreground |
-| **Full sync** | everything else + reconciliation | HTTP `export` / `import` | first connect · foreground · pull-to-refresh · periodic |
-
-Three methods share this engine; the two API methods are the same code, differing only in
-endpoint:
+# Multi-Method Sync 
 
 | Method | Transport | Endpoint |
 |---|---|---|
