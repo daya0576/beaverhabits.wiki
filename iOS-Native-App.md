@@ -1,4 +1,4 @@
-**Try BeaverHabits for iOS:** [Join the TestFlight beta](https://testflight.apple.com/join/cGqCCNQ3)
+**Download on the App Store:** [Beaver Habit Tracker for iPhone & iPad](https://apps.apple.com/app/beaver-habit-tracker/id6761638183)
 
 # Multi-Method Sync 
 

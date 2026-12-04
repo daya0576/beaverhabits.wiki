@@ -35,4 +35,4 @@ For the name of the project, it came from a game called "[Against the Storm](htt
 - [Beaver Habit Tracker Onboard](https://github.com/daya0576/beaverhabits/wiki/Beaver-Habit-Tracker-Onboard)
 - [Automated Docker Builds](https://github.com/daya0576/beaverhabits/wiki/Automated-Dcoker-Builds)
 - [Accessibility Improvements & Tips](https://github.com/daya0576/beaverhabits/discussions/94)
-- [iOS Native App: Offline‐First & Sync](https://github.com/daya0576/beaverhabits/wiki/iOS-Native-App)
+- [iOS & iPadOS App on the App Store](https://apps.apple.com/app/beaver-habit-tracker/id6761638183) ([Offline‐First & Sync architecture](https://github.com/daya0576/beaverhabits/wiki/iOS-Native-App))
